@@ -12,6 +12,10 @@ uint16_t shade(uint16_t c, int k) {
 void initGraphics() {
   arena.setColorDepth(16);
   arena.setPsram(true);
+  // The map and wall art in Assets.h is plain RGB565. Without this LovyanGFX reads
+  // 16-bit image data as byte-swapped, and the floor turns into orange noise.
+  arena.setSwapBytes(true);
+  kodeck.screen.setSwapBytes(true);
   arenaReady = arena.createSprite(320, 240) != nullptr;
 }
 void floorArt(LGFX_Sprite& d) {
