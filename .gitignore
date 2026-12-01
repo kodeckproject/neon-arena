@@ -1,0 +1,6 @@
+# native host built by desktop/native/build.sh
+neon-host
+# results written by the host and the browser gateway
+results.jsonl
+__pycache__/
+*.pyc
