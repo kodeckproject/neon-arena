@@ -95,7 +95,7 @@ python3 tests/pve_lan_test.py
 ```
 All above passed in Linux, using simulated Kodeck API for local tests and real loopback UDP for networking. The old LAN test expected NEON08 packet size and was updated to NEON09.
 
-Console build, 1 Dec 2026: compiled with the ESP32 Arduino core 3.3.13, the Kodeck library (newest code) and LovyanGFX 1.3.1, no errors or warnings; 2,198,291 bytes, 69 % of the 3 MB app partition. The C++ source was then reformatted with clang-format (style in `.clang-format`); the compiled program is the same apart from the build time stamp. The game runs on the Kodeck test bench (1 Dec 2026). Not yet done: FPS measurement on the console, a multi-console radio test and a browser end-to-end rerun. Future: true account auth, native mobile apps, seamless host migration, advanced progression, auto-aim and adjustable graphics quality.
+Console build, 1 Dec 2026: compiled with the ESP32 Arduino core 3.3.13, the Kodeck library (newest code) and LovyanGFX 1.3.1, no errors or warnings; 2,198,291 bytes, 69 % of the 3 MB app partition. The C++ source was then reformatted with clang-format (style in `.clang-format`); the compiled program is the same apart from the build time stamp. The game runs on the Kodeck test bench (1 Dec 2026). The map and wall colours on the console were fixed on 2 Dec 2026: the art in `Assets.h` is plain RGB565, so the arena sprite and the screen use `setSwapBytes(true)`. Not yet done: a multi-console radio test and a browser end-to-end rerun. Future: true account auth, native mobile apps, seamless host migration, advanced progression, auto-aim and adjustable graphics quality.
 
 ## License
 
