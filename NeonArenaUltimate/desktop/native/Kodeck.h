@@ -46,6 +46,7 @@ struct LGFX_Sprite {
   template <class... T>
   void print(T... t) {};
   void setColorDepth(int) {};
+  void setSwapBytes(bool) {};
   void setPsram(bool) {};
   void* createSprite(int, int) { return this; }
 };
